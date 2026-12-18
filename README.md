@@ -28,7 +28,7 @@
 | **[Research Paper Chatbot (RAG)](https://github.com/zakimars/rag-paper-chatbot)** | Chatbot that answers questions about 21 AI research papers and cites the paper and page for every answer. Built a 30-question evaluation; a re-ranking step raised correct-passage retrieval from 60% to 77%. 72 automated tests with CI | Python, FastAPI, Qdrant, Gemini API, Streamlit, Docker |
 | **[Data Job Salary Analysis](https://github.com/zakimars/Job-Salary-Analysis)** | Analysed 5,293 salaries: experience, job type, location and remote work, plus a salary model 8.7% better than baseline | Python, Pandas, scikit-learn |
 | **[Tomato Ripeness Classification](https://github.com/zakimars/Tomato-Ripeness-SVM-PSO)** (Thesis) | Real-time tomato sorter on Raspberry Pi 4 using an SVM tuned with Particle Swarm Optimization; 90.9% test accuracy | Python, scikit-learn, Raspberry Pi |
-| **[NutriRate](https://github.com/NutriRate-Bangkit)**(Bangkit Academy 2024)| Image classification model rating food products A–E, converted to TensorFlow Lite for the Android app | TensorFlow, Keras, TF Lite |
+| **[NutriRate](https://github.com/NutriRate-Bangkit)** (Bangkit Academy 2024)| Image classification model rating food products A–E, converted to TensorFlow Lite for the Android app | TensorFlow, Keras, TF Lite |
 | **Robot Basketball**, ABU Robocon 2025 | C control software and real-time communication for two robots; **4th place nationally** | C, STM32 |
 | **Harvest Day**, ABU Robocon 2024 | Robot control programs; helped build the YOLO object-detection model | C, STM32, Python, YOLO |
 
