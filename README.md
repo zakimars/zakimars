@@ -1,8 +1,8 @@
 <h1 align="center">Hi, I'm Zaki Marsyandi 👋</h1>
 
 <p align="center">
-  <b>Machine Learning & Embedded AI</b> · Electrical Engineering graduate, Brawijaya University<br>
-  I build machine learning models that run on real devices.
+  <b>Machine Learning · LLM Applications · Embedded AI</b> · Electrical Engineering graduate, Brawijaya University<br>
+  I build machine learning and LLM applications, and I measure whether they actually work.
 </p>
 
 <p align="center">
@@ -16,14 +16,16 @@
 ### About me
 
 - 🎓 Electrical Engineering graduate, Brawijaya University (minor in Information Technology)
+- 🧠 LLM applications: retrieval-augmented generation (RAG) chatbots that cite their sources, with proper evaluation
 - 🤖 Applied machine learning and embedded AI: models on Raspberry Pi, phones and microcontrollers
 - 💡 Bangkit Academy 2024 (Machine Learning)
-- 💼 Open to machine learning, data and AI engineering roles
+- 💼 Open to AI engineering, machine learning and data roles
 
 ### Projects
 
 | Project | What I did | Tech |
 |---|---|---|
+| **[Research Paper Chatbot (RAG)](https://github.com/zakimars/rag-paper-chatbot)** ⭐ | Chatbot that answers questions about 21 AI research papers and cites the paper and page for every answer. Built a 30-question evaluation; a re-ranking step raised correct-passage retrieval from **60% to 77%**. 72 automated tests with CI | Python, FastAPI, Qdrant, Gemini API, Streamlit, Docker |
 | **[Data Job Salary Analysis](https://github.com/zakimars/Job-Salary-Analysis)** | Analysed 5,293 salaries: experience, job type, location and remote work, plus a salary model 8.7% better than baseline | Python, Pandas, scikit-learn |
 | **[Tomato Ripeness Classification](https://github.com/zakimars/Tomato-Ripeness-SVM-PSO)** (Thesis) | Real-time tomato sorter on Raspberry Pi 4 using an SVM tuned with Particle Swarm Optimization; 90.9% test accuracy | Python, scikit-learn, Raspberry Pi |
 | **NutriRate** (Bangkit Academy 2024) | Image classification model rating food products A–E, converted to TensorFlow Lite for the Android app | TensorFlow, Keras, TF Lite |
@@ -42,6 +44,14 @@
 <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" alt="Matplotlib">
 <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL">
 
+**LLM applications**<br>
+<img src="https://img.shields.io/badge/RAG-5A4FCF?style=flat-square" alt="RAG">
+<img src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini API">
+<img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square" alt="Qdrant">
+<img src="https://img.shields.io/badge/Sentence%20Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Sentence Transformers">
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit">
+
 **Embedded systems**<br>
 <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C">
 <img src="https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white" alt="STM32">
@@ -52,8 +62,11 @@
 **Tools**<br>
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
 <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub">
+<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+<img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest">
 <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel">
 
 ---
 
-<p align="center">📫 Let's talk about ML, data or embedded AI: <a href="mailto:zakimarsyandi@gmail.com">zakimarsyandi@gmail.com</a></p>
+<p align="center">📫 Let's talk about ML, LLM apps, data or embedded AI: <a href="mailto:zakimarsyandi@gmail.com">zakimarsyandi@gmail.com</a></p>
